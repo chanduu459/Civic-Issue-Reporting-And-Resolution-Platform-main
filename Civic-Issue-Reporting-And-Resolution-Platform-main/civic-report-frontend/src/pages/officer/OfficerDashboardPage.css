@@ -1,0 +1,59 @@
+/* ✅ Responsive Officer Dashboard Layout */
+.dashboard-layout-wrapper {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  width: 100%;
+}
+
+.dashboard-content-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.dashboard-bg {
+  background: #f6fbfb;
+  min-height: 100vh;
+}
+
+.welcome-section {
+  margin-bottom: 30px;
+}
+
+.welcome-section h2 {
+  color: #111827;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.welcome-section p {
+  color: #6b7280;
+  font-size: 16px;
+  margin: 0;
+}
+
+/* ✅ Mobile adjustments */
+@media (max-width: 768px) {
+  .dashboard-layout-wrapper {
+    flex-direction: column;
+  }
+
+  .dashboard-content-wrapper {
+    flex: 1;
+    margin-top: 0;
+    padding-top: 20px;
+  }
+
+  .p-4 {
+    padding: 15px !important;
+  }
+
+  .welcome-section h2 {
+    font-size: 22px;
+  }
+
+  .welcome-section p {
+    font-size: 14px;
+  }
+}
